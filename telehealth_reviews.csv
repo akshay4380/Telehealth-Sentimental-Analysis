@@ -1,0 +1,401 @@
+review_id,date,platform,region,age_group,sentiment_label,comment
+R0000,2025-06-30,PhoneCall,Rural-BC,18-29,negative,My telehealth visit on Zoom: long wait time. Hard to log in.
+R0001,2024-12-22,PhoneCall,Northern-BC,18-29,positive,My telehealth visit on PhoneCall: easy to schedule. Audio was unclear.
+R0002,2024-10-18,PhoneCall,Rural-BC,45-64,negative,My telehealth visit on Zoom: hard to log in. I prefer in-person for some issues.
+R0003,2024-10-11,ClinicPortal,Northern-BC,30-44,neutral,My telehealth visit on PhoneCall: had to reschedule once. The appointment was convenient.
+R0004,2024-10-22,PhoneCall,Northern-BC,65+,negative,My telehealth visit on Teams: long wait time.
+R0005,2025-06-01,Teams,Urban-BC,65+,negative,My telehealth visit on Teams: the call dropped. Instructions were confusing. Follow-up instructions were helpful.
+R0006,2024-09-17,ClinicPortal,Coastal-BC,45-64,positive,My telehealth visit on Teams: easy to schedule.
+R0007,2024-11-13,ClinicPortal,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: follow-up instructions were helpful. The nurse was kind.
+R0008,2024-12-22,Teams,Coastal-BC,18-29,negative,My telehealth visit on ClinicPortal: instructions were confusing.
+R0009,2025-03-17,PhoneCall,Coastal-BC,45-64,negative,My telehealth visit on Zoom: video kept freezing. It saved me travel time.
+R0010,2024-10-28,ClinicPortal,Coastal-BC,30-44,neutral,My telehealth visit on ClinicPortal: the appointment started on time. Instructions were confusing.
+R0011,2025-07-18,ClinicPortal,Urban-BC,30-44,negative,My telehealth visit on Zoom: instructions were confusing.
+R0012,2025-07-04,ClinicPortal,Coastal-BC,18-29,positive,My telehealth visit on Zoom: it saved me travel time.
+R0013,2025-01-02,Zoom,Rural-BC,65+,positive,My telehealth visit on Zoom: follow-up instructions were helpful.
+R0014,2025-01-14,PhoneCall,Urban-BC,30-44,neutral,My telehealth visit on Teams: had to reschedule once. Had trouble finding the link.
+R0015,2024-11-01,Teams,Urban-BC,18-29,negative,My telehealth visit on PhoneCall: did not feel heard.
+R0016,2025-02-17,Zoom,Urban-BC,45-64,positive,My telehealth visit on Zoom: easy to schedule. Long wait time.
+R0017,2025-01-03,PhoneCall,Coastal-BC,30-44,negative,My telehealth visit on PhoneCall: audio was unclear.
+R0018,2025-08-11,Zoom,Rural-BC,65+,positive,My telehealth visit on Zoom: video quality was good.
+R0019,2025-01-06,Zoom,Coastal-BC,18-29,negative,My telehealth visit on PhoneCall: video kept freezing. Easy to schedule. It was okay overall.
+R0020,2025-03-28,PhoneCall,Coastal-BC,30-44,positive,My telehealth visit on Teams: the appointment was convenient.
+R0021,2025-01-25,PhoneCall,Coastal-BC,30-44,neutral,My telehealth visit on PhoneCall: the appointment started on time. The appointment was convenient.
+R0022,2024-09-30,Zoom,Coastal-BC,30-44,positive,My telehealth visit on ClinicPortal: easy to schedule.
+R0023,2025-03-26,Zoom,Urban-BC,18-29,positive,My telehealth visit on Teams: the doctor explained things clearly. Video kept freezing.
+R0024,2024-12-14,ClinicPortal,Urban-BC,45-64,negative,My telehealth visit on ClinicPortal: did not feel heard.
+R0025,2025-04-23,Zoom,Rural-BC,30-44,positive,My telehealth visit on Zoom: felt listened to.
+R0026,2025-01-24,Teams,Coastal-BC,45-64,negative,My telehealth visit on ClinicPortal: hard to log in.
+R0027,2024-11-08,ClinicPortal,Rural-BC,18-29,negative,My telehealth visit on Zoom: long wait time.
+R0028,2025-05-17,PhoneCall,Northern-BC,18-29,negative,My telehealth visit on ClinicPortal: hard to log in. Easy to schedule.
+R0029,2024-11-22,PhoneCall,Coastal-BC,18-29,positive,My telehealth visit on ClinicPortal: video quality was good. The call dropped.
+R0030,2025-04-09,Teams,Rural-BC,45-64,positive,My telehealth visit on Teams: it saved me travel time.
+R0031,2025-06-14,PhoneCall,Urban-BC,30-44,positive,My telehealth visit on ClinicPortal: the appointment was convenient. Audio was unclear.
+R0032,2025-08-09,Teams,Northern-BC,30-44,neutral,My telehealth visit on PhoneCall: it was okay overall. The call dropped.
+R0033,2025-02-27,ClinicPortal,Urban-BC,30-44,negative,My telehealth visit on PhoneCall: video kept freezing. Had trouble finding the link.
+R0034,2025-02-27,PhoneCall,Northern-BC,18-29,positive,My telehealth visit on ClinicPortal: easy to schedule. Video kept freezing.
+R0035,2025-07-08,Zoom,Coastal-BC,30-44,positive,My telehealth visit on PhoneCall: felt listened to. Felt listened to. Did not feel heard.
+R0036,2025-08-06,Zoom,Northern-BC,45-64,positive,My telehealth visit on ClinicPortal: video quality was good. Easy to schedule. It worked fine this time.
+R0037,2025-07-13,ClinicPortal,Coastal-BC,18-29,negative,My telehealth visit on Teams: the call dropped. Hard to log in. It worked fine this time.
+R0038,2025-04-15,PhoneCall,Urban-BC,65+,positive,My telehealth visit on PhoneCall: easy to schedule.
+R0039,2024-12-11,Teams,Rural-BC,18-29,negative,My telehealth visit on Teams: hard to log in. The call dropped. It was okay overall.
+R0040,2025-08-23,PhoneCall,Coastal-BC,65+,positive,My telehealth visit on Teams: the nurse was kind.
+R0041,2024-12-22,Teams,Coastal-BC,18-29,positive,My telehealth visit on PhoneCall: the appointment was convenient.
+R0042,2025-04-15,PhoneCall,Coastal-BC,30-44,negative,My telehealth visit on ClinicPortal: video kept freezing.
+R0043,2025-05-25,PhoneCall,Urban-BC,45-64,negative,My telehealth visit on ClinicPortal: had trouble finding the link.
+R0044,2024-11-17,Teams,Coastal-BC,30-44,positive,My telehealth visit on Teams: felt listened to. Follow-up instructions were helpful.
+R0045,2024-12-15,PhoneCall,Coastal-BC,18-29,negative,My telehealth visit on Zoom: video kept freezing.
+R0046,2025-04-03,Teams,Coastal-BC,30-44,neutral,My telehealth visit on PhoneCall: had to reschedule once. The call dropped.
+R0047,2025-04-28,Teams,Rural-BC,65+,positive,My telehealth visit on Teams: the nurse was kind. Follow-up instructions were helpful.
+R0048,2025-04-21,ClinicPortal,Northern-BC,65+,negative,My telehealth visit on Teams: long wait time. Video quality was good. I prefer in-person for some issues. Had trouble finding the link.
+R0049,2025-02-27,Teams,Rural-BC,18-29,positive,My telehealth visit on Zoom: video quality was good. The doctor explained things clearly.
+R0050,2025-08-09,Zoom,Urban-BC,65+,negative,My telehealth visit on PhoneCall: audio was unclear. The appointment was convenient.
+R0051,2025-02-07,PhoneCall,Coastal-BC,30-44,negative,My telehealth visit on Zoom: the call dropped. I prefer in-person for some issues. The doctor explained things clearly.
+R0052,2025-06-17,Zoom,Northern-BC,65+,positive,My telehealth visit on Zoom: easy to schedule. Felt listened to.
+R0053,2024-10-25,PhoneCall,Northern-BC,65+,negative,My telehealth visit on PhoneCall: video kept freezing.
+R0054,2025-04-27,PhoneCall,Northern-BC,45-64,negative,My telehealth visit on PhoneCall: did not feel heard. Felt listened to.
+R0055,2024-09-15,PhoneCall,Northern-BC,30-44,neutral,My telehealth visit on ClinicPortal: the appointment started on time. The nurse was kind. Had trouble finding the link.
+R0056,2025-06-12,Zoom,Urban-BC,18-29,negative,My telehealth visit on ClinicPortal: the call dropped.
+R0057,2025-04-18,Zoom,Rural-BC,45-64,positive,My telehealth visit on PhoneCall: video quality was good.
+R0058,2025-04-06,ClinicPortal,Northern-BC,65+,positive,My telehealth visit on ClinicPortal: easy to schedule.
+R0059,2024-12-08,Teams,Coastal-BC,45-64,positive,My telehealth visit on Teams: felt listened to. Easy to schedule.
+R0060,2024-12-01,ClinicPortal,Rural-BC,30-44,negative,My telehealth visit on ClinicPortal: instructions were confusing.
+R0061,2024-09-07,ClinicPortal,Coastal-BC,65+,positive,My telehealth visit on Zoom: the appointment was convenient. The form took a while.
+R0062,2024-10-08,Zoom,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: it saved me travel time. Had trouble finding the link. The appointment started on time.
+R0063,2025-04-19,PhoneCall,Northern-BC,65+,neutral,My telehealth visit on PhoneCall: I prefer in-person for some issues. Did not feel heard. Easy to schedule.
+R0064,2025-07-18,Teams,Northern-BC,18-29,positive,My telehealth visit on Teams: the appointment was convenient.
+R0065,2025-01-28,Zoom,Urban-BC,45-64,positive,My telehealth visit on PhoneCall: it saved me travel time. Did not feel heard.
+R0066,2025-04-06,Zoom,Urban-BC,30-44,negative,My telehealth visit on Teams: had trouble finding the link. Easy to schedule.
+R0067,2025-04-13,Zoom,Coastal-BC,45-64,neutral,My telehealth visit on ClinicPortal: it was okay overall. It saved me travel time.
+R0068,2025-02-13,ClinicPortal,Rural-BC,18-29,negative,My telehealth visit on PhoneCall: instructions were confusing. The appointment started on time.
+R0069,2024-11-29,PhoneCall,Coastal-BC,45-64,positive,My telehealth visit on Zoom: the appointment was convenient.
+R0070,2025-02-18,ClinicPortal,Rural-BC,30-44,positive,My telehealth visit on PhoneCall: video quality was good. I prefer in-person for some issues.
+R0071,2024-10-16,ClinicPortal,Northern-BC,45-64,positive,My telehealth visit on PhoneCall: the nurse was kind. Video quality was good.
+R0072,2025-03-31,Zoom,Urban-BC,45-64,positive,My telehealth visit on PhoneCall: video quality was good. Had to reschedule once.
+R0073,2025-01-26,PhoneCall,Coastal-BC,18-29,negative,My telehealth visit on Teams: had trouble finding the link.
+R0074,2024-12-25,Zoom,Coastal-BC,18-29,positive,My telehealth visit on Zoom: easy to schedule. The form took a while.
+R0075,2025-04-01,PhoneCall,Coastal-BC,30-44,negative,My telehealth visit on ClinicPortal: hard to log in.
+R0076,2024-10-06,ClinicPortal,Coastal-BC,45-64,negative,My telehealth visit on Teams: hard to log in.
+R0077,2025-04-17,PhoneCall,Northern-BC,45-64,neutral,My telehealth visit on Teams: had to reschedule once. The appointment was convenient. Instructions were confusing.
+R0078,2025-06-20,PhoneCall,Urban-BC,65+,negative,My telehealth visit on Teams: did not feel heard. It worked fine this time.
+R0079,2025-05-12,Zoom,Urban-BC,45-64,positive,My telehealth visit on Teams: the nurse was kind.
+R0080,2025-04-29,ClinicPortal,Northern-BC,65+,neutral,My telehealth visit on Zoom: the form took a while. Hard to log in. The nurse was kind.
+R0081,2025-07-18,PhoneCall,Rural-BC,18-29,negative,My telehealth visit on ClinicPortal: the call dropped.
+R0082,2025-07-22,Zoom,Coastal-BC,30-44,positive,My telehealth visit on Zoom: felt listened to.
+R0083,2025-06-17,Teams,Urban-BC,30-44,negative,My telehealth visit on PhoneCall: long wait time. The call dropped. The appointment was convenient.
+R0084,2025-04-24,ClinicPortal,Rural-BC,65+,positive,My telehealth visit on ClinicPortal: video quality was good. Hard to log in.
+R0085,2025-07-25,PhoneCall,Northern-BC,65+,neutral,My telehealth visit on ClinicPortal: it worked fine this time. The call dropped.
+R0086,2025-06-22,ClinicPortal,Northern-BC,18-29,neutral,My telehealth visit on ClinicPortal: it was okay overall. The form took a while.
+R0087,2025-01-25,Teams,Northern-BC,30-44,neutral,My telehealth visit on PhoneCall: it worked fine this time. Long wait time.
+R0088,2025-07-19,Zoom,Rural-BC,45-64,negative,My telehealth visit on Teams: instructions were confusing.
+R0089,2025-04-01,Teams,Urban-BC,30-44,negative,My telehealth visit on ClinicPortal: long wait time. I prefer in-person for some issues.
+R0090,2025-05-05,ClinicPortal,Northern-BC,18-29,negative,My telehealth visit on ClinicPortal: the call dropped.
+R0091,2025-06-13,ClinicPortal,Rural-BC,65+,negative,My telehealth visit on PhoneCall: video kept freezing. Easy to schedule.
+R0092,2025-07-24,ClinicPortal,Rural-BC,30-44,positive,My telehealth visit on PhoneCall: the doctor explained things clearly.
+R0093,2025-08-25,ClinicPortal,Coastal-BC,18-29,negative,My telehealth visit on PhoneCall: the call dropped. Video kept freezing.
+R0094,2025-03-18,PhoneCall,Northern-BC,65+,positive,My telehealth visit on Teams: the appointment was convenient. Had to reschedule once.
+R0095,2025-01-22,Zoom,Northern-BC,30-44,negative,My telehealth visit on PhoneCall: hard to log in.
+R0096,2024-10-02,PhoneCall,Northern-BC,30-44,positive,My telehealth visit on ClinicPortal: easy to schedule. The call dropped.
+R0097,2024-09-26,ClinicPortal,Urban-BC,30-44,neutral,My telehealth visit on Zoom: the form took a while. Easy to schedule.
+R0098,2025-02-16,Teams,Rural-BC,45-64,negative,My telehealth visit on Teams: audio was unclear. Easy to schedule.
+R0099,2025-08-05,Zoom,Urban-BC,18-29,neutral,My telehealth visit on Zoom: it was okay overall.
+R0100,2024-10-03,PhoneCall,Coastal-BC,45-64,positive,My telehealth visit on Zoom: easy to schedule. Instructions were confusing. It worked fine this time.
+R0101,2025-04-23,Zoom,Rural-BC,65+,negative,My telehealth visit on ClinicPortal: video kept freezing. Long wait time.
+R0102,2024-10-12,ClinicPortal,Urban-BC,18-29,neutral,My telehealth visit on Zoom: the form took a while.
+R0103,2024-10-21,Zoom,Urban-BC,65+,positive,My telehealth visit on PhoneCall: follow-up instructions were helpful.
+R0104,2025-02-08,PhoneCall,Northern-BC,45-64,negative,My telehealth visit on Zoom: audio was unclear.
+R0105,2025-04-10,Zoom,Northern-BC,30-44,positive,My telehealth visit on Zoom: it saved me travel time. The appointment started on time.
+R0106,2024-09-27,ClinicPortal,Northern-BC,45-64,negative,My telehealth visit on PhoneCall: the call dropped.
+R0107,2025-01-21,Teams,Coastal-BC,18-29,positive,My telehealth visit on Zoom: easy to schedule. The nurse was kind. Video kept freezing.
+R0108,2025-02-27,Zoom,Urban-BC,30-44,negative,My telehealth visit on ClinicPortal: instructions were confusing. Felt listened to.
+R0109,2024-11-20,ClinicPortal,Northern-BC,45-64,negative,My telehealth visit on ClinicPortal: did not feel heard. The appointment was convenient. Audio was unclear.
+R0110,2025-04-15,PhoneCall,Coastal-BC,65+,negative,My telehealth visit on ClinicPortal: video kept freezing. Long wait time.
+R0111,2024-09-24,Teams,Coastal-BC,18-29,positive,My telehealth visit on ClinicPortal: easy to schedule. Did not feel heard. It worked fine this time.
+R0112,2025-02-15,Zoom,Rural-BC,65+,positive,My telehealth visit on ClinicPortal: felt listened to.
+R0113,2024-10-07,PhoneCall,Rural-BC,65+,negative,My telehealth visit on ClinicPortal: hard to log in. Easy to schedule.
+R0114,2025-01-27,Zoom,Coastal-BC,18-29,positive,My telehealth visit on PhoneCall: the doctor explained things clearly.
+R0115,2024-10-16,PhoneCall,Rural-BC,30-44,neutral,My telehealth visit on ClinicPortal: it was okay overall.
+R0116,2024-12-23,ClinicPortal,Urban-BC,18-29,positive,My telehealth visit on ClinicPortal: video quality was good.
+R0117,2024-12-30,Zoom,Urban-BC,45-64,negative,My telehealth visit on Teams: video kept freezing. The call dropped.
+R0118,2025-04-26,PhoneCall,Northern-BC,45-64,positive,My telehealth visit on PhoneCall: it saved me travel time. It worked fine this time.
+R0119,2025-02-28,Zoom,Northern-BC,65+,positive,My telehealth visit on Zoom: the doctor explained things clearly.
+R0120,2025-04-25,Zoom,Coastal-BC,30-44,negative,My telehealth visit on PhoneCall: long wait time. Video kept freezing.
+R0121,2025-09-01,Zoom,Urban-BC,18-29,positive,My telehealth visit on ClinicPortal: the nurse was kind.
+R0122,2025-03-10,ClinicPortal,Coastal-BC,65+,positive,My telehealth visit on ClinicPortal: the nurse was kind.
+R0123,2025-01-24,ClinicPortal,Urban-BC,45-64,negative,My telehealth visit on PhoneCall: long wait time. The appointment started on time.
+R0124,2024-11-06,Zoom,Northern-BC,65+,positive,My telehealth visit on PhoneCall: it saved me travel time.
+R0125,2025-07-28,PhoneCall,Northern-BC,18-29,negative,My telehealth visit on Zoom: the call dropped.
+R0126,2024-12-25,Teams,Urban-BC,18-29,positive,My telehealth visit on Teams: it saved me travel time.
+R0127,2025-08-05,ClinicPortal,Urban-BC,65+,positive,My telehealth visit on Zoom: the doctor explained things clearly.
+R0128,2025-04-13,Zoom,Coastal-BC,45-64,positive,My telehealth visit on Teams: it saved me travel time.
+R0129,2024-12-29,Teams,Northern-BC,65+,negative,My telehealth visit on PhoneCall: audio was unclear.
+R0130,2025-01-23,PhoneCall,Coastal-BC,30-44,neutral,My telehealth visit on PhoneCall: it was okay overall.
+R0131,2025-01-24,Zoom,Urban-BC,45-64,neutral,My telehealth visit on Zoom: had to reschedule once. Had trouble finding the link. Felt listened to.
+R0132,2024-09-14,PhoneCall,Rural-BC,65+,positive,My telehealth visit on ClinicPortal: it saved me travel time. Audio was unclear.
+R0133,2024-11-10,Zoom,Northern-BC,65+,negative,My telehealth visit on Teams: audio was unclear. Audio was unclear. The appointment started on time.
+R0134,2024-09-10,ClinicPortal,Urban-BC,30-44,negative,My telehealth visit on Zoom: hard to log in.
+R0135,2024-10-27,PhoneCall,Rural-BC,30-44,negative,My telehealth visit on Zoom: did not feel heard. Felt listened to. Video kept freezing. The form took a while.
+R0136,2024-12-05,Zoom,Northern-BC,18-29,negative,My telehealth visit on PhoneCall: instructions were confusing.
+R0137,2025-04-29,Zoom,Coastal-BC,45-64,neutral,My telehealth visit on PhoneCall: had to reschedule once.
+R0138,2025-06-25,ClinicPortal,Urban-BC,18-29,positive,My telehealth visit on Zoom: the appointment was convenient. Audio was unclear.
+R0139,2025-07-21,Teams,Urban-BC,18-29,positive,My telehealth visit on PhoneCall: follow-up instructions were helpful. Had trouble finding the link.
+R0140,2025-05-22,PhoneCall,Coastal-BC,45-64,negative,My telehealth visit on ClinicPortal: had trouble finding the link. Easy to schedule. Audio was unclear.
+R0141,2025-03-08,PhoneCall,Coastal-BC,65+,positive,My telehealth visit on Zoom: easy to schedule. The appointment was convenient.
+R0142,2024-10-13,PhoneCall,Rural-BC,65+,neutral,My telehealth visit on ClinicPortal: the form took a while. Had trouble finding the link.
+R0143,2025-02-04,PhoneCall,Coastal-BC,30-44,negative,My telehealth visit on ClinicPortal: hard to log in. It worked fine this time.
+R0144,2025-01-19,Zoom,Rural-BC,65+,negative,My telehealth visit on PhoneCall: the call dropped.
+R0145,2025-03-05,PhoneCall,Rural-BC,30-44,positive,My telehealth visit on ClinicPortal: it saved me travel time. The appointment started on time. Had trouble finding the link.
+R0146,2025-03-23,ClinicPortal,Northern-BC,30-44,negative,My telehealth visit on ClinicPortal: the call dropped.
+R0147,2025-01-13,ClinicPortal,Coastal-BC,30-44,neutral,My telehealth visit on Zoom: the appointment started on time.
+R0148,2024-10-08,PhoneCall,Urban-BC,65+,neutral,My telehealth visit on Teams: I prefer in-person for some issues.
+R0149,2025-06-09,ClinicPortal,Northern-BC,30-44,neutral,My telehealth visit on Zoom: it worked fine this time.
+R0150,2024-12-31,PhoneCall,Rural-BC,45-64,negative,My telehealth visit on Teams: hard to log in. It was okay overall.
+R0151,2025-02-06,PhoneCall,Coastal-BC,65+,negative,My telehealth visit on Zoom: the call dropped. The appointment started on time.
+R0152,2024-11-05,Teams,Urban-BC,65+,negative,My telehealth visit on ClinicPortal: video kept freezing. Follow-up instructions were helpful.
+R0153,2025-02-13,Teams,Northern-BC,45-64,negative,My telehealth visit on Teams: long wait time.
+R0154,2025-07-01,Teams,Urban-BC,45-64,neutral,My telehealth visit on Teams: I prefer in-person for some issues. Instructions were confusing. Felt listened to.
+R0155,2025-05-13,ClinicPortal,Northern-BC,65+,neutral,My telehealth visit on Zoom: had to reschedule once. The appointment was convenient. Instructions were confusing.
+R0156,2024-12-14,ClinicPortal,Urban-BC,45-64,positive,My telehealth visit on PhoneCall: video quality was good. The doctor explained things clearly. The form took a while.
+R0157,2025-03-09,Zoom,Northern-BC,30-44,neutral,My telehealth visit on Teams: I prefer in-person for some issues.
+R0158,2025-07-13,PhoneCall,Urban-BC,30-44,negative,My telehealth visit on PhoneCall: instructions were confusing. Long wait time.
+R0159,2025-05-14,ClinicPortal,Coastal-BC,18-29,neutral,My telehealth visit on PhoneCall: had to reschedule once. Hard to log in.
+R0160,2024-09-25,Zoom,Northern-BC,65+,positive,My telehealth visit on ClinicPortal: video quality was good.
+R0161,2025-03-07,PhoneCall,Northern-BC,18-29,negative,My telehealth visit on ClinicPortal: had trouble finding the link. The appointment was convenient.
+R0162,2025-07-17,Zoom,Urban-BC,18-29,positive,My telehealth visit on ClinicPortal: easy to schedule. Did not feel heard.
+R0163,2025-05-15,Zoom,Rural-BC,18-29,positive,My telehealth visit on PhoneCall: follow-up instructions were helpful. Had to reschedule once.
+R0164,2025-02-15,ClinicPortal,Urban-BC,65+,positive,My telehealth visit on Teams: follow-up instructions were helpful. Had to reschedule once.
+R0165,2025-08-29,ClinicPortal,Coastal-BC,18-29,neutral,My telehealth visit on PhoneCall: it worked fine this time.
+R0166,2025-07-03,PhoneCall,Northern-BC,30-44,positive,My telehealth visit on Zoom: the doctor explained things clearly.
+R0167,2025-04-14,ClinicPortal,Coastal-BC,30-44,negative,My telehealth visit on Zoom: had trouble finding the link. Audio was unclear. It worked fine this time. Video quality was good.
+R0168,2025-08-28,Teams,Urban-BC,45-64,positive,My telehealth visit on Zoom: easy to schedule.
+R0169,2025-06-07,ClinicPortal,Northern-BC,65+,neutral,My telehealth visit on ClinicPortal: the form took a while. Had to reschedule once.
+R0170,2025-02-10,PhoneCall,Northern-BC,45-64,positive,My telehealth visit on PhoneCall: easy to schedule. Instructions were confusing. Felt listened to.
+R0171,2025-01-27,Zoom,Northern-BC,18-29,positive,My telehealth visit on Teams: video quality was good.
+R0172,2025-06-15,ClinicPortal,Urban-BC,18-29,positive,My telehealth visit on ClinicPortal: the nurse was kind.
+R0173,2024-10-22,Teams,Rural-BC,30-44,negative,My telehealth visit on PhoneCall: audio was unclear. Easy to schedule. The form took a while.
+R0174,2024-10-16,Teams,Rural-BC,30-44,positive,My telehealth visit on Zoom: the nurse was kind. Instructions were confusing.
+R0175,2025-01-27,Zoom,Rural-BC,45-64,positive,My telehealth visit on Teams: it saved me travel time. Did not feel heard.
+R0176,2024-11-08,PhoneCall,Northern-BC,30-44,negative,My telehealth visit on PhoneCall: video kept freezing.
+R0177,2025-02-20,ClinicPortal,Urban-BC,30-44,neutral,My telehealth visit on Zoom: I prefer in-person for some issues. The nurse was kind.
+R0178,2024-12-04,Teams,Coastal-BC,45-64,negative,My telehealth visit on Zoom: did not feel heard. It worked fine this time.
+R0179,2025-02-02,Zoom,Northern-BC,45-64,neutral,My telehealth visit on ClinicPortal: the appointment started on time. Easy to schedule.
+R0180,2025-08-20,Zoom,Northern-BC,45-64,negative,My telehealth visit on ClinicPortal: long wait time. It worked fine this time.
+R0181,2025-04-01,PhoneCall,Urban-BC,30-44,negative,My telehealth visit on ClinicPortal: audio was unclear.
+R0182,2024-10-02,Teams,Urban-BC,30-44,negative,My telehealth visit on Zoom: video kept freezing.
+R0183,2024-09-29,PhoneCall,Urban-BC,65+,positive,My telehealth visit on PhoneCall: the nurse was kind. Easy to schedule.
+R0184,2025-03-22,ClinicPortal,Rural-BC,30-44,negative,My telehealth visit on Zoom: long wait time.
+R0185,2024-10-06,PhoneCall,Rural-BC,45-64,negative,My telehealth visit on Zoom: long wait time.
+R0186,2025-03-11,PhoneCall,Coastal-BC,65+,positive,My telehealth visit on PhoneCall: it saved me travel time.
+R0187,2025-05-29,Teams,Urban-BC,18-29,positive,My telehealth visit on PhoneCall: it saved me travel time. Had to reschedule once.
+R0188,2024-12-27,Teams,Coastal-BC,45-64,negative,My telehealth visit on PhoneCall: instructions were confusing.
+R0189,2025-07-12,Zoom,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: easy to schedule. It worked fine this time.
+R0190,2024-09-23,PhoneCall,Coastal-BC,30-44,positive,My telehealth visit on Teams: the appointment was convenient.
+R0191,2025-02-02,Teams,Urban-BC,65+,negative,My telehealth visit on Teams: long wait time. Felt listened to. The call dropped.
+R0192,2025-07-18,PhoneCall,Coastal-BC,18-29,positive,My telehealth visit on Teams: the appointment was convenient.
+R0193,2025-03-29,Teams,Northern-BC,65+,neutral,My telehealth visit on PhoneCall: it worked fine this time.
+R0194,2024-09-30,PhoneCall,Coastal-BC,30-44,positive,My telehealth visit on PhoneCall: the nurse was kind. Easy to schedule.
+R0195,2025-06-02,Teams,Rural-BC,45-64,positive,My telehealth visit on Zoom: felt listened to. The doctor explained things clearly.
+R0196,2025-02-03,Zoom,Urban-BC,30-44,positive,My telehealth visit on ClinicPortal: the appointment was convenient. Audio was unclear.
+R0197,2025-03-23,Teams,Northern-BC,45-64,neutral,My telehealth visit on Teams: the appointment started on time.
+R0198,2024-10-21,PhoneCall,Northern-BC,30-44,positive,My telehealth visit on PhoneCall: follow-up instructions were helpful.
+R0199,2024-11-18,Teams,Northern-BC,30-44,positive,My telehealth visit on ClinicPortal: video quality was good. Easy to schedule. Had to reschedule once.
+R0200,2025-05-09,PhoneCall,Coastal-BC,30-44,positive,My telehealth visit on ClinicPortal: easy to schedule.
+R0201,2024-09-04,PhoneCall,Urban-BC,30-44,negative,My telehealth visit on Zoom: the call dropped. Long wait time. The nurse was kind.
+R0202,2025-08-04,PhoneCall,Rural-BC,18-29,positive,My telehealth visit on PhoneCall: it saved me travel time. The nurse was kind.
+R0203,2024-12-01,Zoom,Rural-BC,30-44,negative,My telehealth visit on PhoneCall: did not feel heard. Felt listened to.
+R0204,2025-08-23,Teams,Northern-BC,18-29,positive,My telehealth visit on Teams: felt listened to. Did not feel heard. The form took a while.
+R0205,2025-08-26,Teams,Rural-BC,65+,negative,My telehealth visit on Zoom: long wait time. Video quality was good.
+R0206,2025-05-29,Zoom,Urban-BC,30-44,neutral,My telehealth visit on Zoom: it worked fine this time.
+R0207,2025-06-06,Zoom,Urban-BC,45-64,neutral,My telehealth visit on ClinicPortal: it worked fine this time. The appointment started on time.
+R0208,2024-10-10,ClinicPortal,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: easy to schedule.
+R0209,2025-08-19,Zoom,Northern-BC,18-29,negative,My telehealth visit on Teams: did not feel heard.
+R0210,2025-02-15,Zoom,Northern-BC,65+,positive,My telehealth visit on PhoneCall: easy to schedule.
+R0211,2024-10-14,ClinicPortal,Urban-BC,18-29,negative,My telehealth visit on PhoneCall: the call dropped. Had to reschedule once.
+R0212,2025-03-04,Zoom,Rural-BC,18-29,positive,My telehealth visit on ClinicPortal: it saved me travel time. The form took a while.
+R0213,2024-10-23,Zoom,Rural-BC,45-64,neutral,My telehealth visit on PhoneCall: the form took a while. Hard to log in. The form took a while.
+R0214,2025-06-14,Teams,Urban-BC,65+,negative,My telehealth visit on Zoom: the call dropped. Did not feel heard.
+R0215,2025-04-04,ClinicPortal,Coastal-BC,18-29,positive,My telehealth visit on ClinicPortal: felt listened to. The form took a while.
+R0216,2024-10-25,Teams,Northern-BC,18-29,positive,My telehealth visit on PhoneCall: easy to schedule.
+R0217,2025-02-19,PhoneCall,Urban-BC,45-64,neutral,My telehealth visit on PhoneCall: I prefer in-person for some issues.
+R0218,2025-08-22,PhoneCall,Urban-BC,45-64,positive,My telehealth visit on ClinicPortal: easy to schedule. Did not feel heard.
+R0219,2025-08-16,Zoom,Coastal-BC,30-44,positive,My telehealth visit on Teams: video quality was good. Had to reschedule once.
+R0220,2025-07-22,ClinicPortal,Urban-BC,45-64,positive,My telehealth visit on Teams: felt listened to. Did not feel heard.
+R0221,2025-06-06,Zoom,Northern-BC,18-29,negative,My telehealth visit on PhoneCall: did not feel heard. Had trouble finding the link.
+R0222,2025-06-16,PhoneCall,Northern-BC,65+,positive,My telehealth visit on Zoom: easy to schedule.
+R0223,2025-02-24,Zoom,Coastal-BC,18-29,positive,My telehealth visit on Teams: the doctor explained things clearly. Easy to schedule.
+R0224,2025-05-25,PhoneCall,Northern-BC,65+,positive,My telehealth visit on Teams: the doctor explained things clearly. It saved me travel time.
+R0225,2024-09-12,ClinicPortal,Rural-BC,30-44,positive,My telehealth visit on Zoom: the nurse was kind.
+R0226,2025-04-25,Teams,Coastal-BC,30-44,neutral,My telehealth visit on PhoneCall: it worked fine this time. It saved me travel time.
+R0227,2025-07-01,PhoneCall,Coastal-BC,18-29,positive,My telehealth visit on PhoneCall: video quality was good.
+R0228,2025-03-07,ClinicPortal,Urban-BC,65+,negative,My telehealth visit on Teams: audio was unclear. The doctor explained things clearly.
+R0229,2025-06-28,Zoom,Northern-BC,45-64,positive,My telehealth visit on PhoneCall: the nurse was kind.
+R0230,2025-02-08,Zoom,Urban-BC,45-64,neutral,My telehealth visit on Teams: had to reschedule once. Felt listened to.
+R0231,2025-06-22,PhoneCall,Coastal-BC,30-44,positive,My telehealth visit on Teams: follow-up instructions were helpful.
+R0232,2025-07-15,Zoom,Northern-BC,18-29,negative,My telehealth visit on PhoneCall: hard to log in. I prefer in-person for some issues.
+R0233,2025-03-29,PhoneCall,Coastal-BC,65+,negative,My telehealth visit on PhoneCall: audio was unclear.
+R0234,2025-01-19,Teams,Northern-BC,30-44,negative,My telehealth visit on Zoom: video kept freezing.
+R0235,2025-06-05,Zoom,Coastal-BC,30-44,negative,My telehealth visit on ClinicPortal: had trouble finding the link. Video kept freezing.
+R0236,2025-04-19,ClinicPortal,Northern-BC,18-29,neutral,My telehealth visit on Zoom: the appointment started on time.
+R0237,2024-11-24,Teams,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: the doctor explained things clearly. The call dropped.
+R0238,2025-01-27,ClinicPortal,Rural-BC,30-44,neutral,My telehealth visit on ClinicPortal: had to reschedule once. Hard to log in.
+R0239,2025-08-26,Teams,Urban-BC,30-44,neutral,My telehealth visit on Teams: the form took a while.
+R0240,2025-07-19,PhoneCall,Coastal-BC,65+,negative,My telehealth visit on ClinicPortal: audio was unclear.
+R0241,2025-04-21,PhoneCall,Northern-BC,18-29,positive,My telehealth visit on ClinicPortal: the doctor explained things clearly.
+R0242,2025-06-01,PhoneCall,Urban-BC,65+,neutral,My telehealth visit on Zoom: it worked fine this time. The nurse was kind.
+R0243,2025-02-23,Zoom,Rural-BC,18-29,neutral,My telehealth visit on PhoneCall: the form took a while. Felt listened to.
+R0244,2025-07-30,ClinicPortal,Urban-BC,45-64,negative,My telehealth visit on Teams: had trouble finding the link. The form took a while. It saved me travel time.
+R0245,2025-03-22,ClinicPortal,Urban-BC,65+,positive,My telehealth visit on Zoom: follow-up instructions were helpful. Follow-up instructions were helpful.
+R0246,2024-09-05,ClinicPortal,Rural-BC,65+,negative,My telehealth visit on Zoom: video kept freezing. The nurse was kind. Audio was unclear.
+R0247,2024-11-08,Teams,Rural-BC,18-29,negative,My telehealth visit on PhoneCall: had trouble finding the link. I prefer in-person for some issues. Video quality was good. Video kept freezing.
+R0248,2025-03-30,PhoneCall,Urban-BC,18-29,negative,My telehealth visit on Teams: hard to log in.
+R0249,2025-02-09,Teams,Urban-BC,45-64,neutral,My telehealth visit on PhoneCall: it was okay overall.
+R0250,2025-08-04,ClinicPortal,Urban-BC,30-44,negative,My telehealth visit on Zoom: audio was unclear.
+R0251,2025-05-12,PhoneCall,Rural-BC,30-44,negative,My telehealth visit on Teams: instructions were confusing.
+R0252,2024-11-07,PhoneCall,Coastal-BC,45-64,negative,My telehealth visit on ClinicPortal: video kept freezing.
+R0253,2025-06-28,Zoom,Rural-BC,45-64,negative,My telehealth visit on Zoom: hard to log in.
+R0254,2025-04-05,PhoneCall,Rural-BC,30-44,positive,My telehealth visit on PhoneCall: the appointment was convenient.
+R0255,2025-02-06,PhoneCall,Urban-BC,18-29,positive,My telehealth visit on Zoom: felt listened to. Easy to schedule. I prefer in-person for some issues.
+R0256,2024-11-01,Zoom,Urban-BC,18-29,positive,My telehealth visit on Teams: video quality was good. The appointment was convenient.
+R0257,2025-03-10,Teams,Northern-BC,18-29,positive,My telehealth visit on Teams: follow-up instructions were helpful.
+R0258,2025-08-31,Zoom,Coastal-BC,65+,negative,My telehealth visit on ClinicPortal: long wait time.
+R0259,2024-10-23,Zoom,Urban-BC,18-29,negative,My telehealth visit on ClinicPortal: long wait time.
+R0260,2024-09-19,PhoneCall,Urban-BC,45-64,positive,My telehealth visit on Teams: the appointment was convenient. The nurse was kind.
+R0261,2024-12-24,Zoom,Coastal-BC,18-29,positive,My telehealth visit on Teams: follow-up instructions were helpful. It worked fine this time. The doctor explained things clearly.
+R0262,2025-03-08,Teams,Northern-BC,45-64,neutral,My telehealth visit on Zoom: I prefer in-person for some issues. The form took a while.
+R0263,2025-06-07,Teams,Urban-BC,18-29,negative,My telehealth visit on Teams: audio was unclear.
+R0264,2025-02-19,Zoom,Coastal-BC,45-64,neutral,My telehealth visit on Zoom: the appointment started on time. Follow-up instructions were helpful.
+R0265,2025-08-31,ClinicPortal,Rural-BC,18-29,positive,My telehealth visit on Teams: easy to schedule.
+R0266,2025-06-25,Zoom,Urban-BC,65+,neutral,My telehealth visit on Zoom: had to reschedule once.
+R0267,2025-02-09,PhoneCall,Northern-BC,45-64,positive,My telehealth visit on ClinicPortal: the appointment was convenient.
+R0268,2025-03-28,Zoom,Northern-BC,30-44,negative,My telehealth visit on ClinicPortal: audio was unclear. Easy to schedule. It was okay overall. Video kept freezing.
+R0269,2025-02-15,Teams,Rural-BC,30-44,negative,My telehealth visit on Teams: had trouble finding the link. Instructions were confusing. The doctor explained things clearly.
+R0270,2024-09-16,PhoneCall,Coastal-BC,30-44,neutral,My telehealth visit on Teams: the form took a while.
+R0271,2025-03-25,ClinicPortal,Rural-BC,45-64,positive,My telehealth visit on Teams: the doctor explained things clearly. It was okay overall. Long wait time.
+R0272,2024-11-02,Zoom,Coastal-BC,18-29,neutral,My telehealth visit on ClinicPortal: the appointment started on time. Had trouble finding the link. The doctor explained things clearly.
+R0273,2024-11-28,ClinicPortal,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: video quality was good. It worked fine this time.
+R0274,2025-03-30,PhoneCall,Rural-BC,18-29,positive,My telehealth visit on PhoneCall: the nurse was kind. Audio was unclear.
+R0275,2025-07-20,Zoom,Coastal-BC,45-64,positive,My telehealth visit on Teams: it saved me travel time.
+R0276,2024-12-02,Zoom,Northern-BC,30-44,negative,My telehealth visit on ClinicPortal: had trouble finding the link.
+R0277,2024-11-21,Zoom,Urban-BC,30-44,positive,My telehealth visit on Teams: felt listened to. The nurse was kind.
+R0278,2025-03-01,Teams,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: the appointment was convenient.
+R0279,2025-06-16,Teams,Coastal-BC,45-64,negative,My telehealth visit on Teams: the call dropped. The call dropped.
+R0280,2025-07-12,Teams,Urban-BC,45-64,positive,My telehealth visit on ClinicPortal: the appointment was convenient. The form took a while. Easy to schedule.
+R0281,2025-05-28,ClinicPortal,Rural-BC,45-64,negative,My telehealth visit on Zoom: the call dropped. It saved me travel time.
+R0282,2025-04-12,PhoneCall,Northern-BC,30-44,negative,My telehealth visit on Teams: did not feel heard.
+R0283,2024-11-05,Teams,Rural-BC,65+,negative,My telehealth visit on ClinicPortal: the call dropped. It saved me travel time.
+R0284,2025-07-25,Zoom,Coastal-BC,30-44,neutral,My telehealth visit on Teams: had to reschedule once. Follow-up instructions were helpful.
+R0285,2024-09-06,ClinicPortal,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: the doctor explained things clearly. Follow-up instructions were helpful. Video kept freezing.
+R0286,2025-03-31,PhoneCall,Coastal-BC,45-64,negative,My telehealth visit on Teams: the call dropped. The doctor explained things clearly. The form took a while.
+R0287,2024-11-23,PhoneCall,Rural-BC,18-29,negative,My telehealth visit on Teams: video kept freezing.
+R0288,2025-06-08,Zoom,Northern-BC,65+,positive,My telehealth visit on Zoom: follow-up instructions were helpful. Hard to log in. The doctor explained things clearly.
+R0289,2024-12-07,PhoneCall,Northern-BC,45-64,negative,My telehealth visit on Teams: did not feel heard. Did not feel heard. The appointment started on time.
+R0290,2024-10-20,Zoom,Urban-BC,30-44,positive,My telehealth visit on Teams: the doctor explained things clearly. The nurse was kind. The appointment started on time. The call dropped.
+R0291,2024-10-17,PhoneCall,Urban-BC,45-64,negative,My telehealth visit on ClinicPortal: video kept freezing. Did not feel heard.
+R0292,2024-11-17,Zoom,Rural-BC,45-64,neutral,My telehealth visit on Zoom: I prefer in-person for some issues. The appointment was convenient. Had trouble finding the link.
+R0293,2025-05-26,PhoneCall,Coastal-BC,30-44,neutral,My telehealth visit on PhoneCall: the form took a while.
+R0294,2024-11-01,PhoneCall,Urban-BC,30-44,negative,My telehealth visit on Teams: video kept freezing. Had to reschedule once.
+R0295,2025-02-11,Zoom,Rural-BC,65+,neutral,My telehealth visit on ClinicPortal: it was okay overall. Did not feel heard. Video quality was good.
+R0296,2025-08-25,PhoneCall,Rural-BC,65+,negative,My telehealth visit on Zoom: the call dropped.
+R0297,2025-03-30,ClinicPortal,Coastal-BC,65+,positive,My telehealth visit on ClinicPortal: the doctor explained things clearly. I prefer in-person for some issues.
+R0298,2024-09-20,PhoneCall,Northern-BC,30-44,negative,My telehealth visit on PhoneCall: had trouble finding the link. Felt listened to.
+R0299,2025-01-22,PhoneCall,Rural-BC,30-44,positive,My telehealth visit on ClinicPortal: the nurse was kind. I prefer in-person for some issues.
+R0300,2024-12-06,PhoneCall,Urban-BC,65+,positive,My telehealth visit on Zoom: the nurse was kind.
+R0301,2024-11-09,Zoom,Urban-BC,30-44,negative,My telehealth visit on PhoneCall: the call dropped. I prefer in-person for some issues.
+R0302,2025-03-08,PhoneCall,Coastal-BC,18-29,neutral,My telehealth visit on ClinicPortal: it was okay overall. I prefer in-person for some issues. Had trouble finding the link.
+R0303,2025-02-24,Teams,Northern-BC,18-29,negative,My telehealth visit on ClinicPortal: audio was unclear. The form took a while.
+R0304,2025-01-16,PhoneCall,Rural-BC,18-29,positive,My telehealth visit on Teams: video quality was good. Easy to schedule.
+R0305,2025-08-31,ClinicPortal,Coastal-BC,65+,negative,My telehealth visit on ClinicPortal: hard to log in. I prefer in-person for some issues.
+R0306,2025-06-27,Zoom,Rural-BC,45-64,neutral,My telehealth visit on PhoneCall: the form took a while. The nurse was kind.
+R0307,2025-07-25,ClinicPortal,Northern-BC,45-64,negative,My telehealth visit on ClinicPortal: instructions were confusing. The doctor explained things clearly.
+R0308,2025-08-05,ClinicPortal,Urban-BC,18-29,negative,My telehealth visit on PhoneCall: instructions were confusing. Easy to schedule.
+R0309,2025-02-23,Teams,Coastal-BC,45-64,negative,My telehealth visit on Teams: instructions were confusing. Video quality was good.
+R0310,2024-11-05,ClinicPortal,Urban-BC,45-64,negative,My telehealth visit on PhoneCall: hard to log in. The appointment started on time.
+R0311,2025-03-10,ClinicPortal,Northern-BC,65+,negative,My telehealth visit on ClinicPortal: audio was unclear.
+R0312,2025-03-31,Zoom,Urban-BC,30-44,neutral,My telehealth visit on ClinicPortal: the form took a while. The doctor explained things clearly. The appointment started on time.
+R0313,2024-11-13,ClinicPortal,Urban-BC,18-29,neutral,My telehealth visit on PhoneCall: I prefer in-person for some issues.
+R0314,2025-06-23,Teams,Coastal-BC,18-29,negative,My telehealth visit on Teams: hard to log in. Had trouble finding the link.
+R0315,2024-09-03,Zoom,Urban-BC,45-64,positive,My telehealth visit on PhoneCall: video quality was good.
+R0316,2024-12-25,ClinicPortal,Northern-BC,30-44,neutral,My telehealth visit on Teams: I prefer in-person for some issues. The appointment started on time.
+R0317,2025-08-18,Teams,Northern-BC,65+,positive,My telehealth visit on PhoneCall: felt listened to. The appointment was convenient. Instructions were confusing.
+R0318,2024-09-12,Teams,Rural-BC,45-64,positive,My telehealth visit on Teams: easy to schedule. Audio was unclear. Video quality was good.
+R0319,2025-07-02,Zoom,Rural-BC,18-29,negative,My telehealth visit on Zoom: long wait time.
+R0320,2025-08-26,Teams,Urban-BC,18-29,positive,My telehealth visit on PhoneCall: the doctor explained things clearly.
+R0321,2025-05-20,Zoom,Northern-BC,18-29,positive,My telehealth visit on Zoom: the doctor explained things clearly. Hard to log in.
+R0322,2025-03-03,PhoneCall,Northern-BC,30-44,negative,My telehealth visit on Teams: had trouble finding the link. Easy to schedule.
+R0323,2024-09-02,Zoom,Rural-BC,18-29,positive,My telehealth visit on Teams: the nurse was kind.
+R0324,2024-10-22,ClinicPortal,Urban-BC,65+,neutral,My telehealth visit on Zoom: it worked fine this time.
+R0325,2025-08-13,ClinicPortal,Coastal-BC,18-29,neutral,My telehealth visit on ClinicPortal: I prefer in-person for some issues. The appointment was convenient. Hard to log in.
+R0326,2024-10-18,ClinicPortal,Northern-BC,30-44,positive,My telehealth visit on ClinicPortal: the appointment was convenient. It saved me travel time. I prefer in-person for some issues.
+R0327,2025-04-04,Teams,Rural-BC,30-44,positive,My telehealth visit on PhoneCall: video quality was good. Did not feel heard.
+R0328,2025-06-19,PhoneCall,Urban-BC,65+,negative,My telehealth visit on PhoneCall: long wait time. Had to reschedule once.
+R0329,2025-05-06,PhoneCall,Rural-BC,65+,negative,My telehealth visit on Teams: long wait time.
+R0330,2025-04-10,Teams,Coastal-BC,45-64,positive,My telehealth visit on Zoom: the doctor explained things clearly. Follow-up instructions were helpful. Audio was unclear.
+R0331,2024-11-24,Zoom,Coastal-BC,45-64,negative,My telehealth visit on PhoneCall: did not feel heard. The appointment was convenient. Hard to log in.
+R0332,2024-10-11,PhoneCall,Coastal-BC,65+,positive,My telehealth visit on Teams: felt listened to. Easy to schedule.
+R0333,2024-10-23,PhoneCall,Coastal-BC,18-29,positive,My telehealth visit on Zoom: the nurse was kind. Had trouble finding the link.
+R0334,2025-05-19,Teams,Coastal-BC,45-64,negative,My telehealth visit on ClinicPortal: long wait time.
+R0335,2025-08-03,ClinicPortal,Coastal-BC,18-29,positive,My telehealth visit on PhoneCall: the appointment was convenient.
+R0336,2025-06-08,ClinicPortal,Rural-BC,18-29,positive,My telehealth visit on ClinicPortal: easy to schedule. Follow-up instructions were helpful.
+R0337,2025-02-21,Zoom,Coastal-BC,18-29,neutral,My telehealth visit on Teams: the form took a while. The form took a while. Audio was unclear. Video quality was good.
+R0338,2025-05-14,Zoom,Rural-BC,65+,neutral,My telehealth visit on Teams: it worked fine this time.
+R0339,2024-11-05,Zoom,Coastal-BC,45-64,neutral,My telehealth visit on Teams: the form took a while.
+R0340,2025-01-19,PhoneCall,Northern-BC,45-64,negative,My telehealth visit on Teams: did not feel heard.
+R0341,2025-08-31,Teams,Urban-BC,30-44,negative,My telehealth visit on ClinicPortal: hard to log in. Felt listened to.
+R0342,2025-05-16,ClinicPortal,Rural-BC,45-64,negative,My telehealth visit on Teams: instructions were confusing. It worked fine this time.
+R0343,2024-09-07,Zoom,Rural-BC,65+,negative,My telehealth visit on PhoneCall: did not feel heard.
+R0344,2024-10-02,ClinicPortal,Urban-BC,18-29,positive,My telehealth visit on Teams: the appointment was convenient. It saved me travel time.
+R0345,2025-05-20,ClinicPortal,Rural-BC,65+,positive,My telehealth visit on Teams: the nurse was kind. Easy to schedule.
+R0346,2024-12-25,ClinicPortal,Urban-BC,30-44,positive,My telehealth visit on PhoneCall: follow-up instructions were helpful. Instructions were confusing.
+R0347,2025-03-13,Zoom,Coastal-BC,45-64,positive,My telehealth visit on Zoom: it saved me travel time. Hard to log in.
+R0348,2024-11-18,ClinicPortal,Rural-BC,45-64,negative,My telehealth visit on Zoom: hard to log in. Had trouble finding the link. Felt listened to.
+R0349,2025-05-17,Teams,Coastal-BC,65+,negative,My telehealth visit on Zoom: the call dropped. Follow-up instructions were helpful.
+R0350,2024-12-21,PhoneCall,Rural-BC,18-29,positive,My telehealth visit on ClinicPortal: easy to schedule.
+R0351,2025-03-15,Zoom,Coastal-BC,45-64,negative,My telehealth visit on ClinicPortal: had trouble finding the link. Easy to schedule.
+R0352,2024-09-23,ClinicPortal,Urban-BC,45-64,negative,My telehealth visit on PhoneCall: instructions were confusing. Follow-up instructions were helpful.
+R0353,2025-08-17,PhoneCall,Rural-BC,30-44,negative,My telehealth visit on Teams: video kept freezing. The appointment was convenient.
+R0354,2024-09-13,PhoneCall,Northern-BC,18-29,negative,My telehealth visit on Teams: did not feel heard.
+R0355,2025-01-11,PhoneCall,Coastal-BC,65+,positive,My telehealth visit on Teams: the appointment was convenient. Felt listened to.
+R0356,2025-06-27,Zoom,Rural-BC,45-64,negative,My telehealth visit on Zoom: did not feel heard. The appointment started on time.
+R0357,2025-03-15,PhoneCall,Rural-BC,65+,neutral,My telehealth visit on PhoneCall: the appointment started on time. Felt listened to.
+R0358,2025-07-22,Teams,Northern-BC,45-64,positive,My telehealth visit on ClinicPortal: easy to schedule. Video quality was good.
+R0359,2025-06-03,Zoom,Northern-BC,30-44,neutral,My telehealth visit on PhoneCall: the appointment started on time. The appointment started on time.
+R0360,2024-10-29,Teams,Rural-BC,65+,negative,My telehealth visit on Teams: the call dropped. It saved me travel time. Audio was unclear.
+R0361,2025-03-02,Teams,Urban-BC,18-29,negative,My telehealth visit on ClinicPortal: video kept freezing. The doctor explained things clearly. Audio was unclear.
+R0362,2025-08-22,Teams,Northern-BC,45-64,positive,My telehealth visit on ClinicPortal: the doctor explained things clearly.
+R0363,2025-01-20,ClinicPortal,Urban-BC,45-64,neutral,My telehealth visit on PhoneCall: it was okay overall. Easy to schedule.
+R0364,2024-11-29,Zoom,Northern-BC,30-44,neutral,My telehealth visit on Zoom: the form took a while.
+R0365,2025-06-25,PhoneCall,Urban-BC,18-29,neutral,My telehealth visit on Zoom: it was okay overall. The doctor explained things clearly.
+R0366,2024-11-08,PhoneCall,Rural-BC,65+,negative,My telehealth visit on ClinicPortal: had trouble finding the link. Did not feel heard.
+R0367,2025-05-22,Teams,Coastal-BC,30-44,positive,My telehealth visit on Teams: the appointment was convenient.
+R0368,2025-05-08,Teams,Rural-BC,45-64,positive,My telehealth visit on Teams: it saved me travel time.
+R0369,2025-04-29,PhoneCall,Rural-BC,18-29,positive,My telehealth visit on PhoneCall: the appointment was convenient.
+R0370,2025-03-12,PhoneCall,Northern-BC,18-29,neutral,My telehealth visit on Teams: I prefer in-person for some issues. Felt listened to.
+R0371,2025-05-08,PhoneCall,Rural-BC,30-44,negative,My telehealth visit on ClinicPortal: did not feel heard. Did not feel heard.
+R0372,2025-04-01,ClinicPortal,Rural-BC,65+,positive,My telehealth visit on Teams: easy to schedule. Hard to log in. Felt listened to. Had to reschedule once.
+R0373,2024-09-23,Teams,Urban-BC,30-44,negative,My telehealth visit on Teams: had trouble finding the link. It saved me travel time.
+R0374,2025-05-23,PhoneCall,Rural-BC,45-64,negative,My telehealth visit on Teams: long wait time. Hard to log in.
+R0375,2024-12-22,PhoneCall,Urban-BC,30-44,neutral,My telehealth visit on Teams: it was okay overall.
+R0376,2024-12-27,PhoneCall,Coastal-BC,30-44,negative,My telehealth visit on Zoom: instructions were confusing. Follow-up instructions were helpful.
+R0377,2025-07-08,Zoom,Urban-BC,65+,positive,My telehealth visit on Teams: easy to schedule.
+R0378,2025-05-26,PhoneCall,Northern-BC,18-29,neutral,My telehealth visit on PhoneCall: had to reschedule once. Hard to log in. The doctor explained things clearly.
+R0379,2025-04-06,Teams,Northern-BC,65+,negative,My telehealth visit on Zoom: did not feel heard. The nurse was kind.
+R0380,2025-05-25,Zoom,Coastal-BC,30-44,negative,My telehealth visit on Zoom: video kept freezing. Long wait time. Video quality was good.
+R0381,2025-01-12,PhoneCall,Northern-BC,45-64,negative,My telehealth visit on ClinicPortal: the call dropped. Did not feel heard.
+R0382,2024-12-01,ClinicPortal,Coastal-BC,45-64,neutral,My telehealth visit on PhoneCall: the form took a while.
+R0383,2024-12-27,PhoneCall,Urban-BC,18-29,neutral,My telehealth visit on Zoom: had to reschedule once.
+R0384,2024-11-22,PhoneCall,Rural-BC,18-29,positive,My telehealth visit on Zoom: video quality was good.
+R0385,2024-10-11,Zoom,Coastal-BC,65+,neutral,My telehealth visit on ClinicPortal: the form took a while. It was okay overall.
+R0386,2025-07-25,PhoneCall,Coastal-BC,18-29,negative,My telehealth visit on Teams: instructions were confusing.
+R0387,2025-01-01,Zoom,Urban-BC,18-29,positive,My telehealth visit on ClinicPortal: felt listened to. Easy to schedule.
+R0388,2025-08-27,Zoom,Rural-BC,45-64,neutral,My telehealth visit on Zoom: the form took a while.
+R0389,2025-04-21,PhoneCall,Rural-BC,45-64,negative,My telehealth visit on Teams: the call dropped.
+R0390,2025-05-21,ClinicPortal,Northern-BC,65+,positive,My telehealth visit on Zoom: the doctor explained things clearly.
+R0391,2025-08-15,PhoneCall,Rural-BC,65+,neutral,My telehealth visit on PhoneCall: had to reschedule once. The call dropped.
+R0392,2025-02-09,PhoneCall,Northern-BC,18-29,positive,My telehealth visit on Teams: the doctor explained things clearly.
+R0393,2024-10-09,Teams,Coastal-BC,45-64,negative,My telehealth visit on ClinicPortal: instructions were confusing. The doctor explained things clearly.
+R0394,2024-12-15,Teams,Urban-BC,30-44,positive,My telehealth visit on ClinicPortal: felt listened to. It worked fine this time. Easy to schedule.
+R0395,2025-06-05,Zoom,Coastal-BC,45-64,neutral,My telehealth visit on Zoom: I prefer in-person for some issues. The doctor explained things clearly. Video kept freezing.
+R0396,2025-05-10,Teams,Northern-BC,65+,negative,My telehealth visit on ClinicPortal: had trouble finding the link.
+R0397,2025-03-21,Teams,Coastal-BC,18-29,positive,My telehealth visit on ClinicPortal: it saved me travel time. Video quality was good.
+R0398,2025-02-14,ClinicPortal,Northern-BC,30-44,negative,My telehealth visit on Zoom: had trouble finding the link. Audio was unclear.
+R0399,2025-04-03,ClinicPortal,Northern-BC,65+,negative,My telehealth visit on Teams: audio was unclear. Follow-up instructions were helpful.
